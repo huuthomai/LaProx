@@ -1,0 +1,26 @@
+# Generated build/install directories and downloaded build dependencies
+/build/
+/dist/
+/deps/
+/*.egg-info/
+/.eggs/
+
+# Compiled extensions, object files and distribution archives
+*.so
+*.pyd
+*.dll
+*.dylib
+*.o
+*.obj
+*.a
+*.lib
+*.egg
+*.whl
+
+# Ninja state, Python caches and installation logs
+.ninja_deps
+.ninja_log
+build.ninja
+__pycache__/
+*.py[cod]
+/log.txt

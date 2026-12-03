@@ -1,0 +1,12 @@
+transformers==4.44.2
+numpy
+torch
+triton
+accelerate
+tqdm
+SentencePiece
+rouge
+fuzzywuzzy
+python-Levenshtein
+protobuf
+# Install flash-attn separately after PyTorch; see README.md.
